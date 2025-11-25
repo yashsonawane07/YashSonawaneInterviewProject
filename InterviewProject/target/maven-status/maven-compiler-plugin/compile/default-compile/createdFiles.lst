@@ -1,0 +1,5 @@
+pageObjects\LoginPagePOM.class
+util\XMLReader.class
+pageObjects\HomePagePOM.class
+pageObjects\MoreFunctionalitiesPOM.class
+base\Base.class

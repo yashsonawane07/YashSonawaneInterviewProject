@@ -1,0 +1,5 @@
+stepDefinition\HomePage.class
+stepDefinition\MoreFunctionalities.class
+runner\TestRunner.class
+stepDefinition\LoginPage.class
+stepDefinition\CommonPage.class
